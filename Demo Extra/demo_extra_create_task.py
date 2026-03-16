@@ -9,7 +9,9 @@ from shared.banner import log, reset_timer, _BOLD, _RESET, _DIM, _CYAN, _YELLOW
 
 async def fetch_data() -> list[int]:
     log(f"{_YELLOW}[fetch_data ]{_RESET} Starting slow data fetch...")
+
     await asyncio.sleep(3)
+
     log(f"{_YELLOW}[fetch_data ]{_RESET} Fetch complete! Got 5 records.")
     return [10, 20, 30, 40, 50]
 

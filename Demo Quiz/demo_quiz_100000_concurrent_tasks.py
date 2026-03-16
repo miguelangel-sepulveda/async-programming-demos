@@ -19,6 +19,7 @@ def _progress_bar(done: int, total: int, width: int = 40) -> str:
 async def task():
     global _completed
     await asyncio.sleep(1)
+
     _completed += 1
     # Update the progress line in-place every 1 000 completions
     if _completed % 1_000 == 0 or _completed == TOTAL:
@@ -39,6 +40,7 @@ async def main():
 
     # Print initial empty bar
     print(_progress_bar(0, TOTAL), end="\r", flush=True)
+
     await asyncio.gather(*tasks)
 
     # Move past the progress line

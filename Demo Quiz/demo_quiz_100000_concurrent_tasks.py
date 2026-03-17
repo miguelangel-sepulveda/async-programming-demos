@@ -1,5 +1,6 @@
 import asyncio
 import sys
+import time
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).parent.parent))
@@ -30,8 +31,6 @@ async def main():
     global _completed
     _completed = 0
     reset_timer()
-
-    import time
 
     start = time.perf_counter()
 
